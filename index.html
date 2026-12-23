@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEDox | ليدوكس - ليد العربيات في زهراء المعادي</title>
+<style>
+body{margin:0;font-family:Cairo,Tahoma,Arial,sans-serif;background:#0d1017;color:#f4f6fa;line-height:1.7}
+main{max-width:640px;margin:0 auto;padding:20px}
+h1{font-size:2.2rem;line-height:1.4;margin:24px 0 8px}h2{margin-top:40px}
+.y{color:#ffc53d}.box{background:#151a25;border-radius:12px;padding:16px;margin:12px 0}
+input,button{box-sizing:border-box;width:100%;font:inherit;padding:12px;border-radius:8px;margin:6px 0 12px}
+input{border:1px solid #5b6478;background:#0d1017;color:#fff}
+button,.btn{border:0;background:#ffc53d;color:#0d1017;font-weight:bold;cursor:pointer}
+.btn{display:block;text-align:center;text-decoration:none;padding:14px;border-radius:10px}
+a{color:#ffc53d}
+</style>
+</head>
+<body>
+<main>
+<strong class="y">LEDox | ليدوكس</strong>
+<h1>نوّر طريقك<br><span class="y">بلمبات ليد للعربية</span></h1>
+<p>تركيب لمبات ليد وضبط زاوية الكشافات في زهراء المعادي. ابعتلنا موديل عربيتك ونقولك المقاس المناسب والسعر قبل ما تيجي.</p>
+<a class="btn" href="#order">احجز دلوقتي</a>
+<h2>أسئلة مهمة</h2>
+<div class="box"><strong>هل تناسب عربيتي؟</strong><br>ابعت الموديل وسنة الصنع ونأكد المقاس قبل التركيب.</div>
+<div class="box"><strong>هل هتضايق السواقين التانيين؟</strong><br>لازم ضبط زاوية الكشاف بعد التركيب، ومراعاة قواعد المرور الخاصة بإضاءة الليد.</div>
+<h2 id="order">احجز</h2>
+<form id="f">
+<label>الاسم<input id="n" required></label>
+<label>رقم الموبايل<input id="p" type="tel" required></label>
+<label>موديل العربية وسنة الصنع<input id="c" required></label>
+<button type="submit">ابعت الطلب على واتساب</button>
+</form>
+<p>واتساب: <a href="https://wa.me/201011343982"><bdi dir="ltr">01011343982</bdi></a> • زهراء المعادي</p>
+</main>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=function(i){return document.getElementById(i).value};
+  var m='طلب من LEDox\nالاسم: '+v('n')+'\nالموبايل: '+v('p')+'\nالعربية: '+v('c');
+  location.href='https://wa.me/201011343982?text='+encodeURIComponent(m);
+});
+</script>
+</body>
+</html>
